@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=System Cleaner
+Comment=Automatic Linux System Startup Cleaner
+Exec=/usr/local/bin/SystemCleaner
+Icon=utilities-system-monitor
+Terminal=false
+Type=Application
+Categories=System;Utility;
+StartupNotify=true
+X-GNOME-Autostart-enabled=true
